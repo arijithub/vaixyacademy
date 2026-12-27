@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 430" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="30" x2="500" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1D3B"/>
+      <stop offset=".55" stop-color="#0E3B72"/>
+      <stop offset="1" stop-color="#101A48"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="190" y1="95" x2="382" y2="339" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E5F6FF"/>
+      <stop offset=".35" stop-color="#9FBBD2"/>
+      <stop offset=".72" stop-color="#526C91"/>
+      <stop offset="1" stop-color="#D6E8F3"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="195" y1="201" x2="357" y2="265" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#37D6F6"/>
+      <stop offset=".55" stop-color="#257BEF"/>
+      <stop offset="1" stop-color="#7B6CFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 250 -241 0 278 216)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20CCFF" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#20CCFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h520v430H0z"/>
+  <path fill="url(#glow)" d="M0 0h520v430H0z"/>
+  <circle cx="277" cy="217" r="165" stroke="#72DBFF" stroke-opacity=".24"/>
+  <circle cx="277" cy="217" r="137" stroke="#72DBFF" stroke-opacity=".14"/>
+  <path d="M118 332c19-71 78-105 158-105s139 34 158 105v48H118v-48Z" fill="url(#metal)" stroke="#DDF4FF" stroke-opacity=".7" stroke-width="3"/>
+  <path d="M159 185c0-74 52-127 118-127s118 53 118 127v62c0 67-49 116-118 116s-118-49-118-116v-62Z" fill="url(#metal)" stroke="#E0F3FF" stroke-width="4"/>
+  <path d="M150 177c13-83 57-130 127-130s115 47 128 130l-35-25-30 13-32-21-37 17-38-17-32 22-31-13-20 24Z" fill="#D8E9F4" stroke="#A8C4D8" stroke-width="4"/>
+  <path d="M173 188c0-10 8-18 18-18h172c10 0 18 8 18 18v48c0 10-8 18-18 18H191c-10 0-18-8-18-18v-48Z" fill="#102846" stroke="#8FEAFF" stroke-width="4"/>
+  <path d="M197 210h159" stroke="url(#visor)" stroke-linecap="round" stroke-width="13"/>
+  <path d="M205 229h35m40 0h66" stroke="#D8FBFF" stroke-linecap="round" stroke-opacity=".8" stroke-width="3"/>
+  <circle cx="128" cy="202" r="21" fill="#314D70" stroke="#A9D5EB" stroke-width="4"/>
+  <circle cx="128" cy="202" r="8" fill="#58DFFF"/>
+  <circle cx="391" cy="202" r="21" fill="#314D70" stroke="#A9D5EB" stroke-width="4"/>
+  <circle cx="391" cy="202" r="8" fill="#58DFFF"/>
+  <path d="M222 282c17 20 35 30 55 30s39-10 56-30" stroke="#507192" stroke-linecap="round" stroke-width="5"/>
+  <path d="M237 338v42m80-42v42" stroke="#E5F7FF" stroke-opacity=".6" stroke-width="4"/>
+  <path d="M34 381h452" stroke="#D4F0FF" stroke-opacity=".18"/>
+  <path d="M34 381h111" stroke="#47D9F0" stroke-width="3"/>
+</svg>

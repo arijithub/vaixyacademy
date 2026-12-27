@@ -1,12 +1,15 @@
 import { useState } from 'react'
 import { benefits, courses, faqs, learningSteps } from '../data/homepage.js'
-import heroVisual from '../assets/reference/hero-visual.jpg'
-import aiCourseImage from '../assets/reference/course-ai.jpg'
-import webCourseImage from '../assets/reference/course-web.jpg'
-import pythonCourseImage from '../assets/reference/course-python.jpg'
-import bootcampVisual from '../assets/reference/bootcamp-visual.jpg'
-import dashboardImage from '../assets/reference/lms-dashboard.jpg'
-import referralProductsImage from '../assets/reference/referral-products.jpg'
+import heroVisual from '../assets/reference/hero-learning.jpg'
+import aiCourseImage from '../assets/reference/course-ai.svg'
+import webCourseImage from '../assets/reference/course-web.svg'
+import pythonCourseImage from '../assets/reference/course-python.svg'
+import bootcampVisual from '../assets/reference/course-ai-robot.jpg'
+import dashboardImage from '../assets/reference/student-dashboard.jpg'
+import referralProductsImage from '../assets/reference/referral-gifts.jpg'
+import priyaPhoto from '../assets/reference/testimonial-priya.png'
+import rohanPhoto from '../assets/reference/testimonial-rohan.png'
+import snehaPhoto from '../assets/reference/testimonial-sneha.png'
 import Icon from './Icon.jsx'
 
 function SectionHeading({ eyebrow, title, text, centered = true }) {
@@ -25,24 +28,23 @@ const courseImages = {
   python: pythonCourseImage,
 }
 
-function CourseArtwork({ type }) {
-  return (
-    <div className={`course-art course-art-${type}`} aria-hidden="true">
-      <img src={courseImages[type]} alt="" loading="lazy" />
-    </div>
-  )
-}
-
 function CourseCard({ course }) {
   return (
     <article className="course-card">
-      <CourseArtwork type={course.art} />
+      <div className={`course-art course-art-${course.art}`} aria-hidden="true">
+        <img src={courseImages[course.art]} alt="" loading="lazy" />
+        {course.popular && <span className="course-popular">Most Popular</span>}
+      </div>
       <div className="course-card-body">
         <div className="course-category">{course.category}</div>
         <h3>{course.title}</h3>
-        <p>{course.description}</p>
+        <div className="course-card-meta">
+          <span><Icon name="calendar" size={12} /> {course.duration}</span>
+          <i />
+          <span>Live + Recorded</span>
+        </div>
         <div className="course-card-bottom">
-          <span>{course.detail}</span>
+          <span className="course-price"><b>{course.price}</b><s>{course.originalPrice}</s></span>
           <a href="#bootcamps" aria-label={`View ${course.title} details`}>
             <Icon name="arrowUpRight" size={18} />
           </a>
@@ -59,18 +61,19 @@ export function HeroSection() {
       <div className="hero-glow hero-glow-two" />
       <div className="hero-grid page-width">
         <div className="hero-copy">
-          <div className="hero-pill"><span /> Learn skills for what’s next</div>
-          <h1>Learn Smarter.<br />Grow <span>Bigger.</span></h1>
+          <div className="hero-pill"><span /> India&apos;s Premier Online Learning Platform</div>
+          <h1>Learn <span>Smarter.</span><br />Grow <span>Bigger.</span></h1>
           <p className="hero-description">
-            Learn from expert mentors, explore in-demand technologies, and build practical skills for your future.
+            Expert-led courses, live bootcamps and interactive learning to help you build in-demand skills for a brighter future.
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="#courses">Explore Courses <Icon name="arrow" size={17} /></a>
-            <a className="button button-quiet" href="#bootcamps"><span className="play-icon"><Icon name="play" size={13} /></span> Discover Bootcamps</a>
+            <a className="button button-quiet" href="#bootcamps"><span className="play-icon"><Icon name="play" size={13} /></span> Join Bootcamp</a>
           </div>
-          <div className="hero-proof">
-            <span className="proof-icon"><Icon name="check" size={16} /></span>
-            <span>Flexible learning <i /> Live classes <i /> Practical projects</span>
+          <div className="hero-stats">
+            <div className="hero-stat"><Icon name="graduation" size={23} /><span><b>50K+</b><small>Students</small></span></div>
+            <div className="hero-stat"><Icon name="star" size={22} /><span><b>4.8/5</b><small>Rating</small></span></div>
+            <div className="hero-stat"><Icon name="trophy" size={22} /><span><b>100+</b><small>Courses</small></span></div>
           </div>
         </div>
         <div className="hero-art-wrap" aria-label="Preview of the VAIXY Academy learning experience">
@@ -89,9 +92,9 @@ export function FeaturedCourses() {
         <div className="course-showcase">
           <div className="courses-intro">
             <SectionHeading
-              eyebrow="OUR COURSES"
+              eyebrow="Our Courses"
               title="Build In-Demand Skills with Expert Guidance"
-              text="Explore industry-focused courses designed to help you grow."
+              text="From AI & Data Science to Web Development, get access to industry-focused courses designed for your career growth."
               centered={false}
             />
             <a className="button button-outline" href="#bootcamps">View All Courses <Icon name="arrow" size={16} /></a>
@@ -110,22 +113,25 @@ export function BootcampSection() {
     <section className="bootcamp-section section-inset" id="bootcamps">
       <div className="bootcamp-inner page-width">
         <div className="bootcamp-copy">
-          <span className="eyebrow eyebrow-light">LEARN LIVE. BUILD CONFIDENCE.</span>
-          <h2>Join Our Live Bootcamps &amp; Supercharge Your Skills</h2>
-          <p>Get hands-on with emerging technologies in focused, expert-led sessions made for curious learners.</p>
-          <div className="bootcamp-meta">
-            <span><Icon name="live" size={17} /> Live &amp; interactive</span>
-            <span><Icon name="practice" size={17} /> Practical learning</span>
-          </div>
-          <a className="button button-light" href="#contact">Explore upcoming sessions <Icon name="arrow" size={16} /></a>
+          <span className="eyebrow eyebrow-light">Upcoming Bootcamps</span>
+          <h2>Join Our <span>Live Bootcamps</span> &amp; Supercharge Your Skills</h2>
+          <p>Hands-on sessions, expert mentorship and real-world projects.</p>
+          <a className="button button-primary" href="#contact">View All Bootcamps <Icon name="arrow" size={16} /></a>
         </div>
+        <article className="bootcamp-event">
+          <span className="bootcamp-status">Upcoming</span>
+          <h3>AI for Everyone Bootcamp</h3>
+          <div className="bootcamp-event-details">
+            <span><Icon name="calendar" size={14} /> 22 Dec, 2026</span>
+            <span><Icon name="live" size={14} /> 7:00 PM (IST)</span>
+            <span><Icon name="video" size={14} /> Online Webinar</span>
+          </div>
+          <b className="bootcamp-price">₹249</b>
+          <a className="button button-light" href="#contact">Register Now <Icon name="arrow" size={15} /></a>
+        </article>
         <div className="bootcamp-art" aria-hidden="true">
           <img src={bootcampVisual} alt="" loading="lazy" />
         </div>
-      </div>
-      <div className="bootcamp-bottom page-width">
-        <span>New sessions are announced regularly.</span>
-        <a href="#contact">Get updates <Icon name="arrowUpRight" size={15} /></a>
       </div>
     </section>
   )
@@ -136,9 +142,8 @@ export function WhyChooseUs() {
     <section className="section benefits-section" id="why-vaixy">
       <div className="page-width">
         <SectionHeading
-          eyebrow="THE VAIXY DIFFERENCE"
           title="Why Choose VAIXY Academy?"
-          text="A thoughtful learning experience built to help you keep moving forward."
+          text="Your Success is Our Mission"
         />
         <div className="benefit-grid">
           {benefits.map((benefit, index) => (
@@ -168,17 +173,15 @@ export function LMSPreview() {
       <div className="page-width lms-grid">
         <DashboardPreview />
         <div className="lms-copy">
-          <span className="eyebrow">YOUR LEARNING, IN ONE PLACE</span>
-          <h2>A Powerful LMS for a Better Learning Experience</h2>
-          <p>Bring your courses, live sessions, examinations and achievements together in a personal student portal.</p>
+          <span className="eyebrow">Your Learning Hub</span>
+          <h2>Powerful LMS for a Better Learning Experience</h2>
           <ul className="lms-features">
-            <li><Icon name="check" size={16} /> Watch recorded video lessons</li>
-            <li><Icon name="check" size={16} /> Join live classes and webinars</li>
-            <li><Icon name="check" size={16} /> Track your learning progress</li>
-            <li><Icon name="check" size={16} /> Access examinations and certificates</li>
+            <li><Icon name="check" size={16} /> Watch HD Video Lessons</li>
+            <li><Icon name="check" size={16} /> Take Online Exams</li>
+            <li><Icon name="check" size={16} /> Download Certificates</li>
+            <li><Icon name="check" size={16} /> Track Your Progress</li>
           </ul>
-          <a className="button button-primary" href="#courses">Explore the learning experience <Icon name="arrow" size={16} /></a>
-          <span className="preview-disclaimer">Student portal preview</span>
+          <a className="button button-primary" href="#courses">Go to Dashboard <Icon name="arrow" size={16} /></a>
         </div>
       </div>
     </section>
@@ -208,39 +211,18 @@ export function LearningJourney() {
   )
 }
 
-function RewardProducts() {
-  return (
-    <div className="reward-products" aria-hidden="true">
-      <div className="reward-product reward-backpack"><span className="bag-loop" /><span className="bag-pocket">V</span><i /></div>
-      <div className="reward-product reward-bottle"><span className="bottle-cap" /><span className="bottle-mark">V</span></div>
-      <div className="reward-product reward-mug"><span className="mug-handle" /><span>V</span></div>
-      <div className="reward-product reward-shirt"><span>V</span></div>
-      <div className="reward-product reward-tote"><span>VAIXY</span><i /></div>
-    </div>
-  )
-}
-
 export function ReferralRewards() {
   return (
     <section className="referral-section section-inset" id="referrals">
       <div className="page-width referral-grid">
         <div className="referral-copy">
-          <span className="eyebrow eyebrow-light">SHARE THE LEARNING</span>
-          <h2>Refer 6 Students &amp;<br />Get a Special Gift</h2>
-          <p>Invite friends to learn with VAIXY Academy. Six qualifying paid referrals can unlock a branded gift.</p>
-          <a className="button button-gold" href="#referral-details">Discover referral rewards <Icon name="arrow" size={16} /></a>
-          <span className="referral-note" id="referral-details">Referral eligibility is subject to programme terms.</span>
+          <span className="eyebrow eyebrow-light">Refer &amp; Earn</span>
+          <h2>Refer 6 Students &amp;<br />Get a Special Gift!</h2>
+          <p>Share your unique referral code and help others learn. Earn exciting rewards!</p>
+          <a className="button button-gold" href="#contact">Get Your Referral Code <Icon name="arrow" size={16} /></a>
         </div>
         <div className="referral-visual">
-          <div className="referral-circle referral-circle-one" />
-          <div className="referral-circle referral-circle-two" />
-          <div className="reward-label"><span>VAIXY REWARDS</span><b>Made for your next chapter</b></div>
-          <img className="referral-products-image" src={referralProductsImage} alt="Illustrative VAIXY Academy branded reward gifts" loading="lazy" />
-          <div className="referral-progress-card">
-            <div><span>YOUR REWARD PROGRESS</span><b>Build your learning circle</b></div>
-            <div className="referral-dots">{Array.from({ length: 6 }, (_, index) => <i key={index}>{index + 1}</i>)}</div>
-            <small>Six qualifying referrals unlock gift eligibility</small>
-          </div>
+          <img className="referral-products-image" src={referralProductsImage} alt="VAIXY Academy branded backpack, bottle, T-shirt, mug and tote bag" loading="lazy" />
         </div>
       </div>
     </section>
@@ -248,25 +230,43 @@ export function ReferralRewards() {
 }
 
 export function Testimonials() {
+  const stories = [
+    {
+      quote: '“VAIXY Academy helped me crack my tech interview. The courses are excellent!”',
+      name: 'Priya Sharma',
+      role: 'Data Analyst',
+      photo: priyaPhoto,
+    },
+    {
+      quote: '“The bootcamp was amazing! Super interactive and well-structured.”',
+      name: 'Rohan Das',
+      role: 'Software Engineer',
+      photo: rohanPhoto,
+    },
+    {
+      quote: '“Great learning platform with supportive mentors.”',
+      name: 'Sneha Roy',
+      role: 'Full Stack Developer',
+      photo: snehaPhoto,
+    },
+  ]
+
   return (
     <section className="section testimonials-section" id="stories">
       <div className="page-width">
-        <div className="testimonial-heading">
-          <SectionHeading
-            eyebrow="LEARNER STORIES"
-            title="What Our Students Say"
-            text="Real student experiences will be shared here as our learning community grows."
-            centered={false}
-          />
-          <span className="stories-note"><Icon name="spark" size={19} /> Real stories, shared with permission</span>
-        </div>
+        <SectionHeading
+          title="What Our Students Say"
+          text="Real Stories. Real Success."
+        />
         <div className="testimonial-grid">
-          {['Learning experiences', 'Skills in practice', 'New possibilities'].map((title, index) => (
-            <article className="testimonial-card" key={title}>
-              <span className={`testimonial-symbol testimonial-symbol-${index + 1}`}><Icon name={index === 0 ? 'book' : index === 1 ? 'practice' : 'career'} size={21} /></span>
-              <h3>{title}</h3>
-              <p>Student feedback will be added here when learners share their stories.</p>
-              <span className="testimonial-attribution">STUDENT STORY · COMING SOON</span>
+          {stories.map((story, index) => (
+            <article className={`testimonial-card testimonial-card-${index + 1}`} key={story.name}>
+              <span className="testimonial-avatar" aria-hidden="true"><img src={story.photo} alt="" loading="lazy" /></span>
+              <div className="testimonial-copy">
+                <p>{story.quote}</p>
+                <h3>— {story.name}</h3>
+                <span className="testimonial-attribution">{story.role}</span>
+              </div>
             </article>
           ))}
         </div>
@@ -371,9 +371,9 @@ export function CTASection() {
       <div className="page-width cta-inner">
         <span className="cta-orb cta-orb-left" />
         <span className="cta-orb cta-orb-right" />
-        <div className="cta-icon"><Icon name="spark" size={22} /></div>
-        <div><span className="eyebrow eyebrow-light">YOUR NEXT CHAPTER STARTS HERE</span><h2>Start Your Learning Journey Today!</h2><p>Build valuable skills, learn with purpose, and create new possibilities.</p></div>
-        <a className="button button-light" href="#courses">Explore Courses <Icon name="arrow" size={16} /></a>
+        <div className="cta-icon"><Icon name="rocket" size={31} className="cta-rocket" /></div>
+        <div><h2>Start Your Learning Journey Today!</h2><p>Join thousands of learners and build a successful career with VAIXY Academy.</p></div>
+        <a className="button button-light" href="#courses">Get Started Free <Icon name="arrow" size={16} /></a>
       </div>
     </section>
   )

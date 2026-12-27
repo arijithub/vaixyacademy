@@ -1,27 +1,28 @@
 export const courses = [
   {
     category: 'AI & MACHINE LEARNING',
-    title: 'Artificial Intelligence',
-    description: 'Explore the tools and ideas shaping the next generation of work.',
+    title: 'Artificial Intelligence & Machine Learning',
     art: 'ai',
-    image: 'course-ai.jpg',
-    detail: 'Practical, guided learning',
+    duration: '6 Months',
+    price: '₹4,999',
+    originalPrice: '₹9,999',
+    popular: true,
   },
   {
     category: 'WEB DEVELOPMENT',
-    title: 'Full Stack Development',
-    description: 'Build a strong foundation for creating modern web experiences.',
+    title: 'Full Stack Web Development',
     art: 'web',
-    image: 'course-web.jpg',
-    detail: 'Learn by building',
+    duration: '3 Months',
+    price: '₹2,999',
+    originalPrice: '₹5,999',
   },
   {
-    category: 'PROGRAMMING',
-    title: 'Python Programming',
-    description: 'Develop problem-solving skills with one of today’s most versatile languages.',
+    category: 'PYTHON PROGRAMMING',
+    title: 'Python Programming Masterclass',
     art: 'python',
-    image: 'course-python.jpg',
-    detail: 'Start with the essentials',
+    duration: '3 Months',
+    price: '₹1,999',
+    originalPrice: '₹3,999',
   },
 ]
 
@@ -29,27 +30,27 @@ export const benefits = [
   {
     icon: 'mentor',
     title: 'Expert Mentors',
-    text: 'Learn with guidance from experienced instructors.',
+    text: 'Industry Professionals',
   },
   {
     icon: 'live',
     title: 'Live & Interactive',
-    text: 'Ask questions and learn together in live sessions.',
+    text: 'Learning',
   },
   {
-    icon: 'flexible',
+    icon: 'laptop',
     title: 'Flexible Learning',
-    text: 'Fit learning around your schedule and goals.',
+    text: 'Anytime, Anywhere',
   },
   {
     icon: 'certificate',
     title: 'Certified Courses',
-    text: 'Recognise your progress with a digital certificate.',
+    text: 'Get Recognized',
   },
   {
-    icon: 'spark',
+    icon: 'gift',
     title: 'Referral Rewards',
-    text: 'Share learning with friends and unlock rewards.',
+    text: 'Earn Exciting Gifts',
   },
 ]
 

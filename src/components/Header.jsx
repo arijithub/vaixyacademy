@@ -1,30 +1,22 @@
 import { useState } from 'react'
 import { courses } from '../data/homepage.js'
 import Icon from './Icon.jsx'
+import logoImage from '../assets/logo.jpeg'
 
 const links = [
   { label: 'Home', href: '#home' },
-  { label: 'Courses', href: '#courses' },
-  { label: 'Bootcamps', href: '#bootcamps' },
+  { label: 'Courses', href: '#courses', dropdown: true },
+  { label: 'Bootcamps', href: '#bootcamps', dropdown: true },
   { label: 'Live Classes', href: '#bootcamps' },
-  { label: 'Resources', href: '#courses' },
-  { label: 'About Us', href: '#why-vaixy' },
+  { label: 'Resources', href: '#resources', dropdown: true },
+  { label: 'About', href: '#why-vaixy' },
   { label: 'Contact', href: '#contact' },
 ]
 
 export function Brand({ compact = false }) {
   return (
     <a className={`brand${compact ? ' brand-compact' : ''}`} href="#home" aria-label="VAIXY Academy home">
-      <span className="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 42 42" fill="none">
-          <path d="M5 8.5 18.5 33 37 7" stroke="currentColor" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
-          <path d="M22 23.5 33 38" stroke="var(--brand-cyan)" strokeWidth="4.5" strokeLinecap="round" />
-        </svg>
-      </span>
-      <span className="brand-name">
-        <strong>VAIXY <em>ACADEMY</em></strong>
-        {!compact && <small>Learn · Practise · Grow</small>}
-      </span>
+      <img className="brand-logo-image" src={logoImage} alt="" />
     </a>
   )
 }
@@ -86,6 +78,7 @@ export default function Header() {
           {links.map((link) => (
             <a href={link.href} key={link.label} onClick={closeMenu}>
               {link.label}
+              {link.dropdown && <Icon name="chevron" size={12} />}
             </a>
           ))}
           <a className="mobile-login" href="#student-portal" onClick={closeMenu}>Student Login</a>
@@ -102,7 +95,6 @@ export default function Header() {
             <Icon name={searchOpen ? 'close' : 'search'} size={19} />
           </button>
           <a className="login-link" href="#student-portal">Student Login</a>
-          <a className="button button-primary header-cta" href="#courses">Get Started <Icon name="arrowUpRight" size={16} /></a>
           <button
             className="icon-button menu-toggle"
             type="button"

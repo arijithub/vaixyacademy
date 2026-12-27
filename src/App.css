@@ -3345,7 +3345,7 @@
   }
 
   .course-category {
-    font-size: 10px;
+    font-size: 11px;
     letter-spacing: 0.08em;
   }
 
@@ -4773,7 +4773,7 @@
   }
 
   .course-card-bottom > span {
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .bootcamp-inner {
@@ -4930,5 +4930,3306 @@
 
   .footer-bottom {
     font-size: clamp(12px, 0.85vw, 14px);
+  }
+}
+
+/* Homepage visual refinement */
+:root {
+  --content-width: 1280px;
+  --text: #102447;
+  --muted: #61738d;
+  --border: #e4ebf5;
+  --light: #f4f8ff;
+  --shadow-card: 0 18px 44px rgba(12, 37, 76, 0.09);
+}
+
+body {
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.page-width {
+  width: min(var(--content-width), calc(100% - 64px));
+}
+
+.section {
+  padding-block: clamp(60px, 6vw, 88px);
+}
+
+.section-inset {
+  width: min(var(--content-width), calc(100% - 48px));
+  border-radius: 28px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+}
+
+.section-heading h2,
+.faq-intro h2,
+.lms-copy h2,
+.referral-copy h2,
+.mobile-app-copy h2 {
+  font-size: clamp(30px, 3vw, 44px);
+  line-height: 1.12;
+}
+
+.section-heading p,
+.lms-copy > p,
+.referral-copy > p,
+.faq-intro > p,
+.mobile-app-copy > p {
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.button {
+  min-height: 48px;
+  padding-inline: 21px;
+  font-size: 13px;
+}
+
+.site-header {
+  height: 76px;
+  background: rgba(5, 19, 43, 0.96);
+}
+
+.header-inner {
+  gap: 28px;
+}
+
+.brand {
+  min-width: 0;
+  width: 196px;
+  flex: 0 0 auto;
+}
+
+.brand-logo-image {
+  display: block;
+  width: 100%;
+  height: 58px;
+  object-fit: cover;
+  object-position: center 56%;
+  mix-blend-mode: screen;
+}
+
+.main-nav {
+  gap: clamp(14px, 1.7vw, 25px);
+}
+
+.main-nav a,
+.login-link {
+  font-size: 13px;
+}
+
+.header-actions {
+  gap: 12px;
+}
+
+.header-cta {
+  min-height: 42px;
+  padding-inline: 17px;
+  border-radius: 22px;
+  font-size: 12px;
+}
+
+.hero-section {
+  min-height: 0;
+  background:
+    radial-gradient(ellipse at 78% 48%, rgba(24, 117, 209, 0.25), transparent 39%),
+    linear-gradient(115deg, #06142d 0%, #081b39 58%, #071832 100%);
+}
+
+.hero-section::after {
+  height: 44px;
+  background: linear-gradient(180deg, transparent, rgba(6, 18, 39, 0.2));
+}
+
+.hero-grid {
+  min-height: clamp(470px, 43vw, 590px);
+  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+  gap: clamp(24px, 4vw, 62px);
+  padding-block: 34px 42px;
+}
+
+.hero-copy {
+  padding-block: 8px;
+}
+
+.hero-pill {
+  margin-bottom: 22px;
+  padding: 8px 14px;
+  font-size: 12px;
+}
+
+.hero-copy h1 {
+  font-size: clamp(48px, 5.2vw, 76px);
+  line-height: 1.01;
+}
+
+.hero-description {
+  max-width: 500px;
+  margin-block: 22px 27px;
+  font-size: clamp(16px, 1.1vw, 18px);
+  line-height: 1.7;
+}
+
+.hero-actions {
+  gap: 12px;
+}
+
+.hero-proof {
+  margin-top: 28px;
+  font-size: 12px;
+}
+
+.hero-art-wrap {
+  min-height: 0;
+  place-items: center end;
+  isolation: isolate;
+}
+
+.hero-reference-image {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: min(100%, 520px);
+  height: auto;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  mix-blend-mode: normal;
+  mask-image: none;
+}
+
+.hero-scroll {
+  display: none;
+}
+
+.courses-section {
+  background: linear-gradient(180deg, #fff 0%, #f8fbff 100%);
+}
+
+.course-showcase {
+  grid-template-columns: minmax(250px, 0.72fr) minmax(0, 1.7fr);
+  gap: clamp(24px, 3.4vw, 48px);
+}
+
+.courses-intro {
+  gap: 24px;
+}
+
+.courses-intro .section-heading h2 {
+  font-size: clamp(30px, 3vw, 40px);
+  line-height: 1.12;
+}
+
+.courses-intro .section-heading p {
+  font-size: 15px;
+}
+
+.course-grid {
+  gap: clamp(12px, 1.4vw, 20px);
+}
+
+.course-card {
+  border-color: #e6edf7;
+  border-radius: 17px;
+  box-shadow: 0 10px 28px rgba(19, 49, 88, 0.07);
+}
+
+.course-card:hover {
+  box-shadow: 0 20px 42px rgba(19, 49, 88, 0.12);
+}
+
+.course-art {
+  height: clamp(132px, 13vw, 178px);
+}
+
+.course-card-body {
+  padding: 18px 17px 16px;
+}
+
+.course-category {
+  font-size: 11px;
+  letter-spacing: 0.11em;
+}
+
+.course-card h3 {
+  margin-block: 9px 6px;
+  font-size: clamp(16px, 1.25vw, 19px);
+  line-height: 1.3;
+}
+
+.course-card p {
+  min-height: 64px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.course-card-bottom {
+  margin-top: 11px;
+}
+
+.course-card-bottom > span {
+  font-size: 12px;
+}
+
+.bootcamp-section {
+  background:
+    radial-gradient(ellipse at 74% 58%, rgba(44, 150, 228, 0.3), transparent 36%),
+    linear-gradient(115deg, #061630, #0d2850 67%, #0a1d3b);
+}
+
+.bootcamp-inner {
+  min-height: 350px;
+  grid-template-columns: 1fr 0.92fr;
+  gap: clamp(24px, 4vw, 60px);
+  padding-block: 40px 30px;
+}
+
+.bootcamp-copy {
+  max-width: 570px;
+}
+
+.bootcamp-copy h2 {
+  font-size: clamp(30px, 3.2vw, 42px);
+  line-height: 1.14;
+}
+
+.bootcamp-copy p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.bootcamp-meta span {
+  font-size: 13px;
+}
+
+.bootcamp-art {
+  min-height: 270px;
+}
+
+.bootcamp-art img {
+  width: min(100%, 390px);
+  height: auto;
+  max-height: 290px;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  filter: drop-shadow(0 18px 30px rgba(0, 6, 22, 0.32));
+}
+
+.bootcamp-bottom {
+  min-height: 54px;
+  font-size: 11px;
+}
+
+.benefits-section {
+  background: #fff;
+}
+
+.benefit-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.benefit-item {
+  min-height: 156px;
+  padding: 21px 13px 17px;
+  background: linear-gradient(180deg, #f8fbff, #f1f6fd);
+  border: 1px solid #e8eff8;
+  border-radius: 17px;
+}
+
+.benefit-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 12px;
+  border-radius: 15px;
+}
+
+.benefit-item h3 {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.benefit-item p {
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.lms-section {
+  background:
+    radial-gradient(ellipse at 24% 58%, rgba(220, 236, 255, 0.76), transparent 44%),
+    #f6f9fe;
+}
+
+.lms-grid {
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: clamp(35px, 5vw, 72px);
+}
+
+.dashboard-scene {
+  min-height: 0;
+}
+
+.dashboard-scene img {
+  border-radius: 20px;
+  box-shadow: 0 24px 55px rgba(20, 48, 84, 0.14);
+}
+
+.lms-copy h2 {
+  font-size: clamp(32px, 3.2vw, 45px);
+}
+
+.lms-features {
+  gap: 13px;
+}
+
+.lms-features li {
+  font-size: 14px;
+}
+
+.preview-disclaimer {
+  font-size: 11px;
+}
+
+.referral-section {
+  background:
+    radial-gradient(ellipse at 78% 45%, rgba(36, 116, 193, 0.32), transparent 40%),
+    linear-gradient(112deg, #06152e, #0b2042 76%, #08182f);
+}
+
+.referral-grid {
+  min-height: 350px;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(24px, 4vw, 60px);
+  padding-block: 42px;
+}
+
+.referral-copy h2 {
+  font-size: clamp(34px, 3.5vw, 48px);
+}
+
+.referral-copy > p {
+  font-size: 15px;
+}
+
+.referral-note {
+  font-size: 10px;
+}
+
+.referral-visual {
+  min-height: 270px;
+}
+
+.referral-products-image {
+  top: 28px;
+  width: 100%;
+  max-height: 190px;
+  object-fit: contain;
+}
+
+.referral-progress-card {
+  padding: 14px 17px;
+}
+
+.referral-progress-card > div:first-child span,
+.referral-progress-card small {
+  font-size: 9px;
+}
+
+.referral-progress-card > div:first-child b {
+  font-size: 11px;
+}
+
+.referral-dots i {
+  width: 25px;
+  height: 25px;
+  font-size: 10px;
+}
+
+.testimonials-section {
+  background: #fff;
+}
+
+.testimonial-heading {
+  margin-bottom: 30px;
+}
+
+.testimonial-heading .section-heading h2 {
+  font-size: clamp(30px, 3vw, 42px);
+}
+
+.testimonial-heading .section-heading p {
+  font-size: 14px;
+}
+
+.stories-note {
+  font-size: 12px;
+}
+
+.testimonial-grid {
+  gap: 18px;
+}
+
+.testimonial-card {
+  min-height: 195px;
+  padding: 22px;
+  background: linear-gradient(155deg, #fff, #f7faff);
+  border-color: #e7edf6;
+  border-radius: 17px;
+  box-shadow: 0 12px 32px rgba(19, 49, 88, 0.06);
+}
+
+.testimonial-card h3 {
+  font-size: 15px;
+}
+
+.testimonial-card p {
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.testimonial-attribution {
+  font-size: 10px;
+}
+
+.cta-section {
+  padding-block: 28px 38px;
+  background: #fff;
+}
+
+.cta-inner {
+  min-height: 164px;
+  padding: 34px 42px;
+  border-radius: 24px;
+}
+
+.cta-inner h2 {
+  font-size: clamp(26px, 2.7vw, 36px);
+}
+
+.cta-inner p {
+  font-size: 14px;
+}
+
+.site-footer {
+  padding-block: 52px 18px;
+}
+
+.footer-main {
+  gap: 36px;
+  padding-bottom: 34px;
+}
+
+.footer-brand-col .brand {
+  width: 205px;
+}
+
+.footer-brand-col .brand-logo-image {
+  height: 62px;
+}
+
+.footer-brand-col > p,
+.footer-contact-col > p,
+.footer-link-col a {
+  font-size: 13px;
+}
+
+.footer-link-col h3,
+.footer-contact-col h3 {
+  font-size: 14px;
+}
+
+.footer-contact-link {
+  font-size: 12px;
+}
+
+.footer-bottom {
+  min-height: 48px;
+  font-size: 12px;
+}
+
+@media (max-width: 1000px) {
+  .site-header {
+    height: 70px;
+  }
+
+  .brand {
+    width: 172px;
+  }
+
+  .brand-logo-image {
+    height: 52px;
+  }
+
+  .main-nav {
+    gap: 12px;
+  }
+
+  .main-nav a,
+  .login-link {
+    font-size: 12px;
+  }
+
+  .header-actions {
+    gap: 7px;
+  }
+
+  .course-showcase {
+    grid-template-columns: minmax(210px, 0.72fr) minmax(0, 1.55fr);
+    gap: 22px;
+  }
+
+  .benefit-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .page-width {
+    width: min(calc(100% - 36px), 600px);
+  }
+
+  .section {
+    padding-block: 48px;
+  }
+
+  .section-inset {
+    width: calc(100% - 24px);
+    border-radius: 23px;
+  }
+
+  .site-header {
+    height: 64px;
+  }
+
+  .header-inner {
+    width: calc(100% - 30px);
+    gap: 12px;
+  }
+
+  .brand {
+    width: 158px;
+  }
+
+  .brand-logo-image {
+    height: 48px;
+  }
+
+  .main-nav {
+    top: 63px;
+    padding: 9px 18px 18px;
+  }
+
+  .main-nav a {
+    min-height: 48px;
+    font-size: 14px;
+  }
+
+  .icon-button {
+    width: 38px;
+    height: 38px;
+  }
+
+  .hero-grid {
+    min-height: 0;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding-block: 42px 35px;
+  }
+
+  .hero-copy {
+    max-width: 560px;
+  }
+
+  .hero-pill {
+    margin-bottom: 19px;
+    font-size: 11px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(42px, 10.5vw, 56px);
+  }
+
+  .hero-description {
+    max-width: 480px;
+    margin-block: 17px 21px;
+    font-size: 16px;
+  }
+
+  .hero-actions {
+    gap: 10px;
+  }
+
+  .hero-actions .button {
+    min-height: 47px;
+    font-size: 13px;
+  }
+
+  .hero-proof {
+    margin-top: 20px;
+    font-size: 12px;
+  }
+
+  .hero-art-wrap {
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+    place-items: center;
+  }
+
+  .hero-reference-image {
+    width: 100%;
+    object-fit: contain;
+    border-radius: 0;
+    mask-image: none;
+  }
+
+  .courses-intro {
+    gap: 16px;
+    margin-bottom: 23px;
+  }
+
+  .courses-intro .section-heading h2 {
+    font-size: clamp(29px, 8vw, 36px);
+  }
+
+  .courses-intro .section-heading p {
+    font-size: 15px;
+  }
+
+  .course-showcase {
+    display: block;
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .course-card:last-child {
+    grid-column: auto;
+  }
+
+  .course-art,
+  .course-card:last-child .course-art {
+    height: 190px;
+  }
+
+  .course-card-body {
+    padding: 18px;
+  }
+
+  .course-card h3 {
+    font-size: 19px;
+  }
+
+  .course-category {
+    font-size: 11px;
+  }
+
+  .course-card p {
+    min-height: 0;
+    font-size: 14px;
+  }
+
+  .course-card-bottom > span {
+    font-size: 12px;
+  }
+
+  .bootcamp-inner {
+    min-height: 0;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding-block: 29px 12px;
+  }
+
+  .bootcamp-copy h2 {
+    font-size: clamp(29px, 8vw, 36px);
+  }
+
+  .bootcamp-copy p {
+    font-size: 15px;
+  }
+
+  .bootcamp-meta {
+    gap: 16px;
+  }
+
+  .bootcamp-meta span {
+    font-size: 12px;
+  }
+
+  .bootcamp-art {
+    min-height: 0;
+  }
+
+  .bootcamp-art img {
+    width: min(100%, 330px);
+    max-height: 250px;
+  }
+
+  .bootcamp-bottom {
+    width: calc(100% - 36px);
+    min-height: 48px;
+    font-size: 10px;
+  }
+
+  .benefits-section .section-heading-centered {
+    margin-bottom: 25px;
+  }
+
+  .benefit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .benefit-item {
+    min-height: 148px;
+    padding: 17px 10px 14px;
+  }
+
+  .benefit-item h3 {
+    font-size: 14px;
+  }
+
+  .benefit-item p {
+    font-size: 12px;
+  }
+
+  .lms-grid {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+
+  .lms-copy h2 {
+    font-size: clamp(30px, 8vw, 37px);
+  }
+
+  .lms-copy > p {
+    font-size: 15px;
+  }
+
+  .lms-features li {
+    font-size: 14px;
+  }
+
+  .dashboard-scene {
+    order: 2;
+    width: 100%;
+    margin: 0;
+  }
+
+  .lms-copy {
+    order: 1;
+  }
+
+  .referral-grid {
+    min-height: 0;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding-block: 29px;
+  }
+
+  .referral-copy h2 {
+    font-size: clamp(33px, 9vw, 42px);
+  }
+
+  .referral-copy > p {
+    font-size: 14px;
+  }
+
+  .referral-visual {
+    width: 100%;
+    min-height: 252px;
+  }
+
+  .referral-products-image {
+    top: 23px;
+    max-height: 152px;
+  }
+
+  .referral-progress-card {
+    padding: 12px 13px;
+  }
+
+  .referral-progress-card > div:first-child span,
+  .referral-progress-card small {
+    font-size: 10px;
+  }
+
+  .referral-progress-card > div:first-child b {
+    font-size: 11px;
+  }
+
+  .referral-progress-card > div:first-child {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .testimonial-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .testimonial-card {
+    min-height: 0;
+    padding: 19px;
+  }
+
+  .testimonial-attribution {
+    font-size: 10px;
+  }
+
+  .stories-note {
+    font-size: 11px;
+  }
+
+  .cta-section {
+    padding-block: 14px 28px;
+  }
+
+  .cta-inner {
+    min-height: 0;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+    padding: 25px 22px;
+  }
+
+  .cta-inner h2 {
+    font-size: 27px;
+  }
+
+  .cta-inner p {
+    font-size: 13px;
+  }
+
+  .site-footer {
+    padding-top: 38px;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 27px 20px;
+  }
+
+  .footer-brand-col {
+    grid-column: span 2;
+  }
+
+  .footer-brand-col > p,
+  .footer-contact-col > p,
+  .footer-link-col a {
+    font-size: 12px;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-block: 15px 4px;
+    font-size: 11px;
+  }
+
+  .footer-bottom > div {
+    flex-wrap: wrap;
+    gap: 12px 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .page-width {
+    width: calc(100% - 30px);
+  }
+
+  .hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+
+  .hero-proof span:last-child {
+    gap: 7px;
+  }
+
+  .course-art,
+  .course-card:last-child .course-art {
+    height: 170px;
+  }
+
+  .benefit-grid {
+    gap: 9px;
+  }
+
+  .benefit-item {
+    padding-inline: 8px;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 900px) {
+  .page-width {
+    width: calc(100% - 48px);
+  }
+
+  .site-header {
+    height: 60px;
+  }
+
+  .header-inner {
+    width: calc(100% - 40px);
+    gap: 12px;
+  }
+
+  .brand {
+    width: 132px;
+  }
+
+  .brand-logo-image {
+    height: 42px;
+  }
+
+  .main-nav {
+    gap: 8px;
+  }
+
+  .main-nav a,
+  .login-link {
+    font-size: 11px;
+  }
+
+  .header-actions {
+    gap: 4px;
+  }
+
+  .header-cta {
+    min-height: 34px;
+    padding-inline: 10px;
+    font-size: 10px;
+  }
+
+  .icon-button {
+    width: 30px;
+    height: 32px;
+  }
+
+  .hero-grid {
+    min-height: 390px;
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    gap: 16px;
+    padding-block: 20px;
+  }
+
+  .hero-pill {
+    margin-bottom: 15px;
+    padding: 7px 11px;
+    font-size: 10px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(36px, 5vw, 44px);
+  }
+
+  .hero-description {
+    margin-block: 14px 18px;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .hero-actions {
+    gap: 8px;
+  }
+
+  .hero-actions .button {
+    min-height: 39px;
+    padding-inline: 12px;
+    font-size: 11px;
+  }
+
+  .hero-proof {
+    margin-top: 17px;
+    font-size: 11px;
+  }
+
+  .hero-art-wrap {
+    min-height: 0;
+  }
+
+  .hero-reference-image {
+    width: min(100%, 420px);
+  }
+
+  .courses-section,
+  .benefits-section,
+  .lms-section,
+  .testimonials-section {
+    padding-block: 30px;
+  }
+
+  .course-showcase {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .courses-intro {
+    align-items: flex-end;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 0;
+  }
+
+  .courses-intro .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .courses-intro .section-heading p {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  .courses-intro .button {
+    min-height: 38px;
+    flex: 0 0 auto;
+    padding-inline: 14px;
+    font-size: 12px;
+  }
+
+  .course-grid {
+    gap: 12px;
+  }
+
+  .course-card {
+    border-radius: 15px;
+  }
+
+  .course-art {
+    height: 120px;
+  }
+
+  .course-card-body {
+    padding: 14px 13px 12px;
+  }
+
+  .course-category {
+    font-size: 11px;
+  }
+
+  .course-card h3 {
+    margin-block: 7px;
+    font-size: 16px;
+    line-height: 1.3;
+  }
+
+  .course-card p {
+    display: block;
+    min-height: 0;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .course-card-bottom {
+    min-height: 36px;
+    margin-top: 8px;
+    padding-top: 7px;
+  }
+
+  .course-card-bottom > span {
+    font-size: 12px;
+  }
+
+  .course-card-bottom a {
+    width: 28px;
+    height: 28px;
+  }
+
+  .bootcamp-inner {
+    min-height: 235px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
+    gap: 14px;
+    padding-block: 24px 16px;
+  }
+
+  .bootcamp-copy {
+    padding-left: 0;
+  }
+
+  .bootcamp-copy h2 {
+    margin-block: 9px;
+    font-size: 30px;
+  }
+
+  .bootcamp-copy p {
+    font-size: 14px;
+  }
+
+  .bootcamp-meta {
+    gap: 12px;
+    margin-block: 12px;
+  }
+
+  .bootcamp-meta span {
+    font-size: 12px;
+  }
+
+  .bootcamp-copy .button {
+    min-height: 37px;
+    padding-inline: 13px;
+    font-size: 12px;
+  }
+
+  .bootcamp-art {
+    min-height: 0;
+  }
+
+  .bootcamp-art img {
+    width: min(100%, 235px);
+    max-height: 205px;
+  }
+
+  .bootcamp-bottom {
+    display: none;
+  }
+
+  .benefits-section .section-heading-centered {
+    margin-bottom: 18px;
+  }
+
+  .benefits-section .section-heading h2 {
+    margin-block: 7px;
+    font-size: 27px;
+  }
+
+  .benefits-section .section-heading p {
+    font-size: 13px;
+  }
+
+  .benefit-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .benefit-item {
+    min-height: 126px;
+    padding: 12px 7px 10px;
+    border-radius: 13px;
+  }
+
+  .benefit-icon {
+    width: 37px;
+    height: 37px;
+    margin-bottom: 7px;
+    border-radius: 11px;
+  }
+
+  .benefit-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .benefit-item h3 {
+    font-size: 13px;
+  }
+
+  .benefit-item p {
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  .lms-grid {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: 24px;
+  }
+
+  .lms-copy h2 {
+    font-size: 31px;
+  }
+
+  .lms-copy > p {
+    margin-bottom: 13px;
+    font-size: 14px;
+  }
+
+  .lms-features {
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .lms-features li {
+    font-size: 14px;
+  }
+
+  .lms-copy .button {
+    min-height: 38px;
+    padding-inline: 13px;
+    font-size: 12px;
+  }
+
+  .preview-disclaimer {
+    font-size: 9px;
+  }
+
+  .referral-grid {
+    min-height: 230px;
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    gap: 20px;
+    padding-block: 24px;
+  }
+
+  .referral-copy h2 {
+    font-size: 34px;
+  }
+
+  .referral-copy > p {
+    font-size: 14px;
+  }
+
+  .button-gold {
+    min-height: 39px;
+    margin-top: 14px;
+    padding-inline: 14px;
+    font-size: 12px;
+  }
+
+  .referral-note {
+    font-size: 9px;
+  }
+
+  .referral-visual {
+    min-height: 194px;
+  }
+
+  .referral-products-image {
+    top: 22px;
+    max-height: 120px;
+  }
+
+  .referral-progress-card {
+    padding: 9px 12px;
+  }
+
+  .referral-progress-card > div:first-child span,
+  .referral-progress-card small {
+    font-size: 8px;
+  }
+
+  .referral-progress-card > div:first-child b {
+    font-size: 9px;
+  }
+
+  .referral-dots {
+    gap: 5px;
+    margin-top: 6px;
+  }
+
+  .referral-dots i {
+    width: 20px;
+    height: 20px;
+    font-size: 8px;
+  }
+
+  .testimonial-heading {
+    margin-bottom: 16px;
+  }
+
+  .testimonial-heading .section-heading h2 {
+    margin-block: 6px;
+    font-size: 28px;
+  }
+
+  .testimonial-heading .section-heading p {
+    font-size: 12px;
+  }
+
+  .stories-note {
+    font-size: 10px;
+  }
+
+  .testimonial-grid {
+    gap: 10px;
+  }
+
+  .testimonial-card {
+    min-height: 150px;
+    padding: 13px;
+    border-radius: 13px;
+  }
+
+  .testimonial-symbol {
+    width: 30px;
+    height: 30px;
+    margin-bottom: 7px;
+  }
+
+  .testimonial-card h3 {
+    font-size: 14px;
+  }
+
+  .testimonial-card p {
+    font-size: 13px;
+  }
+
+  .testimonial-attribution {
+    margin-top: 9px;
+    font-size: 9px;
+  }
+
+  .cta-section {
+    padding-block: 16px;
+  }
+
+  .cta-inner {
+    min-height: 110px;
+    gap: 15px;
+    padding: 20px 24px;
+    border-radius: 17px;
+  }
+
+  .cta-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .cta-inner h2 {
+    margin-block: 5px 3px;
+    font-size: 24px;
+  }
+
+  .cta-inner p {
+    font-size: 13px;
+  }
+
+  .cta-inner .button {
+    min-height: 38px;
+    padding-inline: 13px;
+    font-size: 12px;
+  }
+
+  .site-footer {
+    padding-block: 28px 14px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1.15fr 0.75fr 0.85fr 1.05fr;
+    gap: 17px;
+    padding-bottom: 20px;
+  }
+
+  .footer-brand-col .brand {
+    width: 145px;
+  }
+
+  .footer-brand-col .brand-logo-image {
+    height: 44px;
+  }
+
+  .footer-brand-col > p {
+    margin-block: 8px;
+  }
+
+  .footer-brand-col > p,
+  .footer-contact-col > p,
+  .footer-link-col a {
+    font-size: 11px;
+  }
+
+  .footer-link-col,
+  .footer-contact-col {
+    gap: 6px;
+  }
+
+  .footer-link-col h3,
+  .footer-contact-col h3 {
+    margin-bottom: 4px;
+    font-size: 12px;
+  }
+
+  .footer-portal-button {
+    min-height: 32px;
+    padding-inline: 9px;
+    font-size: 9px;
+  }
+
+  .footer-app-note {
+    font-size: 8px;
+  }
+
+  .footer-bottom {
+    min-height: 36px;
+    align-items: center;
+    flex-direction: row;
+    padding-block: 0;
+    font-size: 10px;
+  }
+
+  .footer-bottom > div {
+    flex-wrap: nowrap;
+    gap: 10px;
+  }
+}
+
+@media (min-width: 901px) {
+  .main-nav a,
+  .login-link {
+    font-size: 13px;
+  }
+
+  .header-cta {
+    font-size: 12px;
+  }
+
+  .hero-pill,
+  .eyebrow {
+    font-size: 12px;
+  }
+
+  .section-heading p,
+  .hero-description,
+  .bootcamp-copy p,
+  .benefit-item p,
+  .lms-copy > p,
+  .referral-copy > p,
+  .testimonial-card p,
+  .cta-inner p {
+    font-size: 16px;
+  }
+
+  .course-category {
+    font-size: 12px;
+  }
+
+  .course-card h3 {
+    font-size: 19px;
+  }
+
+  .course-card p {
+    font-size: 15px;
+  }
+
+  .course-card-bottom > span {
+    font-size: 13px;
+  }
+
+  .bootcamp-meta span,
+  .lms-features li {
+    font-size: 15px;
+  }
+
+  .benefit-item h3,
+  .testimonial-card h3 {
+    font-size: 16px;
+  }
+
+  .referral-note,
+  .referral-progress-card small,
+  .testimonial-attribution,
+  .stories-note,
+  .footer-app-note {
+    font-size: 12px;
+  }
+
+  .footer-brand-col > p,
+  .footer-contact-col > p,
+  .footer-link-col a {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 900px) {
+  .main-nav a,
+  .login-link {
+    font-size: 12px;
+  }
+
+  .header-cta {
+    font-size: 11px;
+  }
+
+  .hero-pill {
+    font-size: 11px;
+  }
+
+  .hero-actions .button {
+    font-size: 12px;
+  }
+
+  .course-category {
+    font-size: 12px;
+  }
+
+  .course-card h3 {
+    font-size: 17px;
+  }
+
+  .course-card p {
+    font-size: 14px;
+  }
+
+  .course-card-bottom > span {
+    font-size: 13px;
+  }
+
+  .benefit-item h3 {
+    font-size: 14px;
+  }
+
+  .benefit-item p {
+    font-size: 13px;
+  }
+
+  .referral-note {
+    font-size: 10px;
+  }
+
+  .referral-progress-card > div:first-child span,
+  .referral-progress-card small {
+    font-size: 10px;
+  }
+
+  .referral-progress-card > div:first-child b,
+  .testimonial-card h3 {
+    font-size: 12px;
+  }
+
+  .referral-dots i {
+    font-size: 10px;
+  }
+
+  .testimonial-heading .section-heading p,
+  .testimonial-card p {
+    font-size: 14px;
+  }
+
+  .stories-note,
+  .testimonial-attribution {
+    font-size: 11px;
+  }
+
+  .cta-inner p {
+    font-size: 14px;
+  }
+
+  .footer-brand-col > p,
+  .footer-contact-col > p,
+  .footer-link-col a {
+    font-size: 12px;
+  }
+
+  .footer-link-col h3,
+  .footer-contact-col h3 {
+    font-size: 13px;
+  }
+
+  .footer-portal-button {
+    font-size: 11px;
+  }
+
+  .footer-app-note {
+    font-size: 10px;
+  }
+
+  .footer-bottom {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 700px) {
+  .course-category {
+    font-size: 12px;
+  }
+
+  .course-card-bottom > span {
+    font-size: 13px;
+  }
+
+  .benefit-item p {
+    font-size: 13px;
+  }
+
+  .referral-progress-card > div:first-child span,
+  .referral-progress-card small {
+    font-size: 11px;
+  }
+
+  .testimonial-attribution,
+  .bootcamp-bottom,
+  .footer-bottom {
+    font-size: 11px;
+  }
+
+  .stories-note,
+  .cta-inner p,
+  .footer-brand-col > p,
+  .footer-contact-col > p,
+  .footer-link-col a,
+  .footer-app-note {
+    font-size: 13px;
+  }
+}
+
+.site-header {
+  height: 72px;
+  background: #06152d;
+  border-bottom: 1px solid rgba(156, 191, 232, 0.12);
+}
+
+.header-inner {
+  height: 100%;
+}
+
+.brand {
+  width: 150px;
+  flex: 0 0 auto;
+}
+
+.brand-logo-image {
+  width: 100%;
+  height: 42px;
+  object-fit: cover;
+}
+
+.main-nav {
+  gap: clamp(13px, 1.55vw, 23px);
+}
+
+.main-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: #e5edf9;
+  font-size: 13px;
+}
+
+.login-link {
+  font-size: 13px;
+}
+
+.hero-section {
+  background:
+    radial-gradient(ellipse at 81% 58%, rgba(24, 109, 212, 0.3), transparent 38%),
+    linear-gradient(112deg, #06152d 0%, #0b2041 62%, #102e5a 100%);
+}
+
+.hero-grid {
+  min-height: 470px;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(22px, 3vw, 48px);
+  padding-block: 34px;
+}
+
+.hero-copy {
+  padding-bottom: 0;
+}
+
+.hero-pill {
+  margin-bottom: 24px;
+  font-size: 13px;
+}
+
+.hero-copy h1 {
+  font-size: clamp(48px, 5.2vw, 72px);
+  letter-spacing: -0.055em;
+}
+
+.hero-description {
+  max-width: 510px;
+  margin-block: 20px 25px;
+  color: #d3deef;
+  font-size: 17px;
+  line-height: 1.58;
+}
+
+.hero-actions {
+  gap: 14px;
+}
+
+.hero-actions .button {
+  min-height: 48px;
+  padding-inline: 21px;
+  font-size: 14px;
+}
+
+.hero-art-wrap {
+  min-height: 0;
+}
+
+.hero-reference-image {
+  width: 100%;
+  max-height: 430px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.hero-stats {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.5vw, 36px);
+  margin-top: 32px;
+}
+
+.hero-stat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #30c9ed;
+}
+
+.hero-stat:nth-child(2) {
+  color: #ffc52f;
+}
+
+.hero-stat:nth-child(3) {
+  color: #ffbf32;
+}
+
+.hero-stat > span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hero-stat b {
+  color: #fff;
+  font-size: 18px;
+  line-height: 1.1;
+}
+
+.hero-stat small {
+  color: #d5dfec;
+  font-size: 13px;
+}
+
+.courses-section {
+  padding-block: 54px;
+}
+
+.course-showcase {
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.75fr);
+  align-items: center;
+  gap: 34px;
+}
+
+.courses-intro {
+  gap: 24px;
+}
+
+.courses-intro .section-heading h2 {
+  font-size: clamp(29px, 2.8vw, 38px);
+  line-height: 1.12;
+}
+
+.section-heading p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.course-grid {
+  gap: 17px;
+}
+
+.course-card {
+  border-radius: 17px;
+  box-shadow: 0 8px 25px rgba(18, 49, 91, 0.08);
+}
+
+.course-art {
+  height: clamp(135px, 12vw, 170px);
+}
+
+.course-popular {
+  position: absolute;
+  z-index: 1;
+  top: 9px;
+  left: 10px;
+  padding: 5px 10px;
+  color: #fff;
+  background: #7457e9;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.course-card-body {
+  padding: 15px 15px 13px;
+}
+
+.course-category {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+
+.course-card h3 {
+  min-height: 42px;
+  margin-block: 7px;
+  font-size: 17px;
+  line-height: 1.25;
+}
+
+.course-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #60748e;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.course-card-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.course-card-meta svg {
+  color: #287ce1;
+}
+
+.course-card-meta i {
+  width: 1px;
+  height: 12px;
+  background: #cbd5e2;
+}
+
+.course-card-bottom {
+  min-height: 37px;
+  align-items: center;
+  margin-top: 11px;
+  padding-top: 10px;
+}
+
+.course-price {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.course-price b {
+  color: #0e1f3c;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.course-price s {
+  color: #8996a9;
+  font-size: 11px;
+}
+
+.course-card-bottom a {
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+}
+
+.bootcamp-section {
+  width: calc(100% - 36px);
+  max-width: 1440px;
+  margin-inline: auto;
+  border-radius: 26px;
+  background:
+    radial-gradient(ellipse at 75% 65%, rgba(30, 127, 237, 0.24), transparent 38%),
+    linear-gradient(112deg, #071733, #0b2145 72%, #0c2a59);
+}
+
+.bootcamp-inner {
+  position: relative;
+  min-height: 300px;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.05fr) minmax(0, 0.65fr);
+  align-items: center;
+  gap: 18px;
+  padding-block: 34px;
+}
+
+.bootcamp-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 430px;
+  padding-left: 0;
+}
+
+.eyebrow {
+  color: #2381e9;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.03em;
+  text-transform: none;
+}
+
+.eyebrow-light {
+  color: #31d0ed;
+}
+
+.bootcamp-copy h2 {
+  margin-block: 14px;
+  font-size: clamp(29px, 2.8vw, 40px);
+  line-height: 1.16;
+}
+
+.bootcamp-copy h2 span {
+  color: #39d4eb;
+}
+
+.bootcamp-copy p {
+  max-width: 360px;
+  margin-bottom: 19px;
+  color: #e0e9f5;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.bootcamp-copy .button {
+  min-height: 43px;
+  padding-inline: 18px;
+  font-size: 13px;
+}
+
+.bootcamp-event {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  min-height: 215px;
+  grid-template-columns: 1fr auto;
+  align-content: center;
+  gap: 12px 15px;
+  padding: 22px;
+  background: rgba(10, 29, 61, 0.88);
+  border: 1px solid rgba(66, 141, 232, 0.48);
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15);
+}
+
+.bootcamp-status {
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding: 5px 11px;
+  color: #fff;
+  background: #31ad74;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.bootcamp-event h3 {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #fff;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.bootcamp-event-details {
+  display: grid;
+  gap: 8px;
+  color: #dce8f6;
+  font-size: 13px;
+}
+
+.bootcamp-event-details span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.bootcamp-event-details svg {
+  flex: 0 0 auto;
+  color: #ffc238;
+}
+
+.bootcamp-price {
+  align-self: start;
+  justify-self: end;
+  padding: 8px 14px;
+  color: #152743;
+  background: #ffc42e;
+  border-radius: 18px;
+  font-size: 16px;
+}
+
+.bootcamp-event .button {
+  grid-column: 1 / -1;
+  justify-self: end;
+  min-height: 38px;
+  padding-inline: 16px;
+  color: #122644;
+  font-size: 13px;
+}
+
+.bootcamp-art {
+  position: relative;
+  z-index: 1;
+  min-height: 230px;
+  height: 100%;
+  margin-right: -22px;
+  overflow: hidden;
+  align-self: stretch;
+  border-radius: 0 22px 22px 0;
+}
+
+.bootcamp-art img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  object-position: 50% center;
+  mix-blend-mode: screen;
+  opacity: 0.95;
+}
+
+.benefits-section {
+  padding-block: 52px;
+  background:
+    radial-gradient(ellipse at 13% 55%, rgba(90, 172, 246, 0.1), transparent 34%),
+    #f8fbff;
+}
+
+.benefits-section .section-heading-centered {
+  margin-bottom: 25px;
+}
+
+.benefits-section .section-heading h2,
+.testimonial-heading .section-heading h2 {
+  margin-block: 0 6px;
+  font-size: clamp(30px, 3vw, 40px);
+}
+
+.benefits-section .section-heading p,
+.testimonial-heading .section-heading p {
+  margin: 0;
+  color: #304563;
+  font-size: 17px;
+}
+
+.benefit-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.benefit-item {
+  min-height: 145px;
+  padding: 19px 14px 15px;
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(227, 237, 250, 0.78);
+  border-radius: 16px;
+  box-shadow: 0 8px 22px rgba(33, 76, 127, 0.055);
+}
+
+.benefit-icon {
+  width: 44px;
+  height: 44px;
+  margin-bottom: 9px;
+  border-radius: 50%;
+}
+
+.benefit-item h3 {
+  margin-bottom: 4px;
+  font-size: 15px;
+}
+
+.benefit-item p {
+  max-width: none;
+  font-size: 13px;
+}
+
+.lms-section {
+  padding-block: 54px;
+  background: #fff;
+}
+
+.lms-grid {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(40px, 6vw, 90px);
+}
+
+.dashboard-scene img {
+  border-radius: 18px;
+  box-shadow: 0 18px 45px rgba(30, 73, 129, 0.11);
+}
+
+.lms-copy h2 {
+  margin-block: 12px 20px;
+  font-size: clamp(34px, 3.3vw, 46px);
+  line-height: 1.1;
+}
+
+.lms-features {
+  gap: 13px;
+  margin-bottom: 24px;
+}
+
+.lms-features li {
+  color: #314b6c;
+  font-size: 16px;
+}
+
+.lms-copy .button {
+  min-height: 45px;
+  padding-inline: 19px;
+  font-size: 14px;
+}
+
+.referral-section {
+  width: calc(100% - 36px);
+  max-width: 1440px;
+  margin-inline: auto;
+  border-radius: 24px;
+  background:
+    radial-gradient(ellipse at 78% 58%, rgba(33, 100, 188, 0.24), transparent 40%),
+    linear-gradient(112deg, #07162f, #0a1a38 75%, #10153b);
+}
+
+.referral-grid {
+  min-height: 0;
+  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+  gap: clamp(28px, 4vw, 58px);
+  padding-block: 28px;
+}
+
+.referral-copy h2 {
+  margin-block: 12px;
+  font-size: clamp(34px, 3.3vw, 48px);
+  line-height: 1.1;
+}
+
+.referral-copy > p {
+  max-width: 410px;
+  margin-bottom: 16px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.button-gold {
+  min-height: 43px;
+  margin-top: 3px;
+  padding-inline: 18px;
+  font-size: 13px;
+}
+
+.referral-visual {
+  min-height: 0;
+}
+
+.referral-products-image {
+  position: static;
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  filter: none;
+}
+
+.testimonials-section {
+  padding-block: 54px;
+  background:
+    radial-gradient(ellipse at 8% 52%, rgba(100, 178, 247, 0.09), transparent 29%),
+    #fbfdff;
+}
+
+.testimonials-section .section-heading-centered {
+  margin-bottom: 27px;
+}
+
+.testimonial-grid {
+  gap: 17px;
+}
+
+.testimonial-card {
+  display: grid;
+  min-height: 160px;
+  grid-template-columns: 62px minmax(0, 1fr);
+  align-items: center;
+  gap: 13px;
+  padding: 18px;
+  background: #f4f8fe;
+  border: 1px solid #e9f0fa;
+  border-radius: 17px;
+  box-shadow: none;
+}
+
+.testimonial-avatar {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(145deg, #42b8e8, #4464bc);
+  border: 3px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 5px 13px rgba(38, 95, 165, 0.15);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.testimonial-card-2 .testimonial-avatar {
+  background: linear-gradient(145deg, #9974da, #475d9f);
+}
+
+.testimonial-card-3 .testimonial-avatar {
+  background: linear-gradient(145deg, #e79a75, #bb567f);
+}
+
+.testimonial-copy {
+  min-width: 0;
+}
+
+.testimonial-card p {
+  margin: 0 0 12px;
+  color: #17304f;
+  font-size: 14px;
+  font-weight: 550;
+  line-height: 1.5;
+}
+
+.testimonial-card h3 {
+  margin: 0;
+  color: #26405f;
+  font-size: 13px;
+}
+
+.testimonial-attribution {
+  display: block;
+  margin-top: 3px;
+  color: #6f8199;
+  font-size: 12px;
+}
+
+.cta-section {
+  padding-block: 12px 35px;
+  background: #fbfdff;
+}
+
+.cta-inner {
+  display: grid;
+  min-height: 136px;
+  grid-template-columns: 65px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 36px;
+  background: linear-gradient(105deg, #18c5df, #1476d7 57%, #125bb8);
+  border-radius: 22px;
+}
+
+.cta-icon {
+  width: 56px;
+  height: 56px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.17);
+  border-radius: 50%;
+}
+
+.cta-inner h2 {
+  margin: 0 0 5px;
+  font-size: clamp(24px, 2.7vw, 34px);
+}
+
+.cta-inner p {
+  margin: 0;
+  color: #e6f5ff;
+  font-size: 15px;
+}
+
+.cta-inner .button {
+  min-height: 47px;
+  padding-inline: 21px;
+  color: #14417a;
+  font-size: 14px;
+}
+
+.cta-orb {
+  display: none;
+}
+
+.site-footer {
+  padding-block: 48px 20px;
+  background: #06152d;
+}
+
+.footer-main {
+  grid-template-columns: 1.2fr 0.75fr 0.9fr 1.2fr 1.1fr;
+  gap: 28px;
+  padding-bottom: 34px;
+}
+
+.footer-brand-col .brand {
+  width: 165px;
+  margin-bottom: 17px;
+}
+
+.footer-brand-col .brand-logo-image {
+  height: 44px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 9px;
+}
+
+.footer-socials a {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  color: #d8e7fa;
+  border: 1px solid rgba(193, 216, 244, 0.22);
+  border-radius: 50%;
+}
+
+.footer-socials a:hover {
+  color: #fff;
+  background: rgba(37, 131, 232, 0.26);
+}
+
+.footer-link-col,
+.footer-contact-col,
+.footer-app-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.footer-link-col h3,
+.footer-contact-col h3,
+.footer-app-col h3 {
+  margin: 3px 0 4px;
+  color: #fff;
+  font-size: 15px;
+}
+
+.footer-link-col a,
+.footer-contact-col a,
+.footer-contact-col span {
+  color: #c5d2e3;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.footer-link-col a:hover,
+.footer-contact-col a:hover {
+  color: #53d4ec;
+}
+
+.footer-contact-col a,
+.footer-contact-col span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-contact-col svg {
+  flex: 0 0 auto;
+  color: #c8dbf4;
+}
+
+.footer-portal-button {
+  min-height: 42px;
+  padding-inline: 17px;
+  font-size: 13px;
+}
+
+.footer-app-note {
+  color: #cad8e9;
+  font-size: 12px;
+}
+
+.footer-bottom {
+  min-height: 43px;
+  padding-top: 15px;
+  color: #bdcce0;
+  border-top: 1px solid rgba(190, 213, 242, 0.15);
+  font-size: 12px;
+}
+
+.footer-bottom > div {
+  gap: 22px;
+}
+
+.footer-bottom a {
+  color: #bdcce0;
+}
+
+.footer-bottom a:hover {
+  color: #53d4ec;
+}
+
+@media (min-width: 901px) {
+  .main-nav a,
+  .login-link {
+    font-size: 13px;
+  }
+
+  .section-heading p,
+  .hero-description,
+  .bootcamp-copy p,
+  .benefit-item p,
+  .lms-copy > p,
+  .referral-copy > p,
+  .testimonial-card p,
+  .cta-inner p {
+    font-size: 16px;
+  }
+
+  .course-card p {
+    font-size: 14px;
+  }
+
+  .course-card-meta {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 900px) {
+  .header-inner {
+    gap: 9px;
+  }
+
+  .brand {
+    width: 120px;
+  }
+
+  .main-nav {
+    gap: 8px;
+  }
+
+  .main-nav a,
+  .login-link {
+    font-size: 11px;
+  }
+
+  .hero-grid {
+    min-height: 420px;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: 15px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(39px, 5.2vw, 48px);
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .hero-stats {
+    gap: 15px;
+  }
+
+  .hero-stat {
+    gap: 7px;
+  }
+
+  .hero-stat b {
+    font-size: 16px;
+  }
+
+  .hero-stat small {
+    font-size: 12px;
+  }
+
+  .course-showcase {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .courses-intro {
+    align-items: flex-end;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .courses-intro .section-heading {
+    max-width: 490px;
+  }
+
+  .course-art {
+    height: 125px;
+  }
+
+  .course-card-body {
+    padding: 12px 11px;
+  }
+
+  .course-card h3 {
+    min-height: 42px;
+    font-size: 15px;
+  }
+
+  .course-card-meta {
+    flex-wrap: wrap;
+    gap: 4px;
+    font-size: 10px;
+  }
+
+  .course-price b {
+    font-size: 16px;
+  }
+
+  .course-price s {
+    font-size: 10px;
+  }
+
+  .bootcamp-inner {
+    min-height: 320px;
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.05fr) minmax(0, 0.55fr);
+    gap: 10px;
+  }
+
+  .bootcamp-copy h2 {
+    font-size: 28px;
+  }
+
+  .bootcamp-event {
+    padding: 16px;
+  }
+
+  .bootcamp-event h3 {
+    font-size: 17px;
+  }
+
+  .bootcamp-event-details {
+    font-size: 11px;
+  }
+
+  .bootcamp-art {
+    margin-right: -18px;
+  }
+
+  .benefit-grid {
+    gap: 8px;
+  }
+
+  .benefit-item {
+    padding-inline: 9px;
+  }
+
+  .benefit-item h3 {
+    font-size: 13px;
+  }
+
+  .benefit-item p {
+    font-size: 12px;
+  }
+
+  .lms-grid {
+    gap: 30px;
+  }
+
+  .referral-grid {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 22px;
+  }
+
+  .testimonial-grid {
+    gap: 10px;
+  }
+
+  .testimonial-card {
+    grid-template-columns: 43px minmax(0, 1fr);
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .testimonial-avatar {
+    width: 42px;
+    height: 42px;
+    font-size: 12px;
+  }
+
+  .testimonial-card p {
+    font-size: 12px;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  .footer-brand-col {
+    grid-row: span 2;
+  }
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    height: 66px;
+  }
+
+  .brand {
+    width: 138px;
+  }
+
+  .brand-logo-image {
+    height: 40px;
+  }
+
+  .hero-grid {
+    min-height: 0;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding-block: 30px 22px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(42px, 11vw, 56px);
+  }
+
+  .hero-description {
+    margin-block: 16px 19px;
+    font-size: 16px;
+  }
+
+  .hero-stats {
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 23px;
+  }
+
+  .hero-stat {
+    gap: 6px;
+  }
+
+  .hero-stat svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .hero-stat b {
+    font-size: 16px;
+  }
+
+  .hero-stat small {
+    font-size: 12px;
+  }
+
+  .hero-art-wrap {
+    width: calc(100% + 20px);
+    margin-inline: -10px;
+  }
+
+  .hero-reference-image {
+    max-height: none;
+  }
+
+  .courses-section,
+  .benefits-section,
+  .lms-section,
+  .testimonials-section {
+    padding-block: 42px;
+  }
+
+  .course-showcase {
+    display: block;
+  }
+
+  .courses-intro {
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+
+  .courses-intro .section-heading h2 {
+    font-size: clamp(29px, 8vw, 36px);
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .course-art {
+    height: 185px;
+  }
+
+  .course-card-body {
+    padding: 15px;
+  }
+
+  .course-card h3 {
+    min-height: 0;
+    font-size: 19px;
+  }
+
+  .course-card-meta {
+    font-size: 12px;
+  }
+
+  .course-price b {
+    font-size: 19px;
+  }
+
+  .bootcamp-section,
+  .referral-section {
+    width: calc(100% - 22px);
+    border-radius: 21px;
+  }
+
+  .bootcamp-inner {
+    min-height: 0;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding-block: 25px;
+  }
+
+  .bootcamp-copy h2 {
+    max-width: 520px;
+    font-size: clamp(29px, 8vw, 37px);
+  }
+
+  .bootcamp-event {
+    min-height: 0;
+    grid-template-columns: 1fr auto;
+    gap: 11px;
+    padding: 17px;
+  }
+
+  .bootcamp-event h3 {
+    font-size: 19px;
+  }
+
+  .bootcamp-event-details {
+    font-size: 12px;
+  }
+
+  .bootcamp-art {
+    min-height: 190px;
+    height: auto;
+    margin: 0;
+    border-radius: 14px;
+  }
+
+  .bootcamp-art img {
+    min-height: 190px;
+  }
+
+  .benefit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .benefit-item {
+    min-height: 130px;
+  }
+
+  .benefit-item h3 {
+    font-size: 14px;
+  }
+
+  .benefit-item p {
+    font-size: 13px;
+  }
+
+  .lms-grid {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+
+  .lms-copy {
+    order: 1;
+  }
+
+  .dashboard-scene {
+    order: 2;
+  }
+
+  .lms-copy h2 {
+    font-size: clamp(32px, 8vw, 39px);
+  }
+
+  .lms-features li {
+    font-size: 15px;
+  }
+
+  .referral-grid {
+    min-height: 0;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding-block: 24px;
+  }
+
+  .referral-copy h2 {
+    font-size: clamp(32px, 8vw, 40px);
+  }
+
+  .referral-copy > p {
+    font-size: 15px;
+  }
+
+  .referral-visual {
+    width: calc(100% + 20px);
+    margin-inline: -10px;
+  }
+
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+
+  .testimonial-card {
+    min-height: 130px;
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 12px;
+    padding: 15px;
+  }
+
+  .testimonial-avatar {
+    width: 49px;
+    height: 49px;
+  }
+
+  .testimonial-card p {
+    font-size: 14px;
+  }
+
+  .cta-section {
+    padding-block: 8px 26px;
+  }
+
+  .cta-inner {
+    grid-template-columns: 48px 1fr;
+    gap: 11px;
+    padding: 21px 18px;
+  }
+
+  .cta-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .cta-inner h2 {
+    font-size: 24px;
+  }
+
+  .cta-inner p {
+    font-size: 14px;
+  }
+
+  .cta-inner .button {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 18px;
+  }
+
+  .footer-brand-col {
+    grid-column: 1 / -1;
+  }
+
+  .footer-brand-col .brand {
+    margin-bottom: 12px;
+  }
+
+  .footer-contact-col,
+  .footer-app-col {
+    min-width: 0;
+  }
+
+  .footer-contact-col a,
+  .footer-contact-col span {
+    align-items: flex-start;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-bottom > div {
+    flex-wrap: wrap;
+    gap: 8px 15px;
+  }
+}
+
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero-grid {
+  position: relative;
+  min-height: clamp(350px, 46.5vw, 670px);
+  padding-block: 50px;
+}
+
+.hero-copy {
+  z-index: 2;
+  grid-column: 1;
+  max-width: 560px;
+}
+
+.hero-art-wrap {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: calc(50% - 50vw);
+  bottom: 0;
+  width: min(calc(67% + clamp(30px, 9vw, 130px)), 1040px);
+  margin: 0;
+  overflow: hidden;
+  animation: none;
+}
+
+.hero-reference-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  object-position: right center;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  mix-blend-mode: lighten;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 20%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 20%);
+}
+
+@media (min-width: 701px) and (max-width: 900px) {
+  .hero-grid {
+    min-height: 324px;
+    padding-block: 18px;
+  }
+
+  .hero-actions .button {
+    min-height: 39px;
+    padding-inline: 12px;
+    font-size: 11px;
+  }
+
+  .hero-stats {
+    margin-top: 20px;
+  }
+
+  .hero-art-wrap {
+    right: calc(50% - 50vw);
+    width: 62%;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero-grid {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    padding-block: 0 22px;
+  }
+
+  .hero-copy {
+    max-width: none;
+    order: 1;
+  }
+
+  .hero-art-wrap {
+    position: relative;
+    order: 0;
+    inset: auto;
+    width: calc(100% + 20px);
+    height: clamp(175px, 55vw, 225px);
+    flex: 0 0 auto;
+    margin: -10px -10px -18px;
+    overflow: hidden;
+  }
+
+  .hero-reference-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    object-fit: cover;
+    object-position: 70% 34%;
+    -webkit-mask-image: linear-gradient(to bottom, #000 34%, rgba(0, 0, 0, 0.8) 66%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 34%, rgba(0, 0, 0, 0.8) 66%, transparent 100%);
+  }
+}
+
+.testimonial-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+}
+
+@media (min-width: 901px) {
+  .main-nav a,
+  .login-link {
+    font-size: 16px;
+  }
+
+  .hero-pill,
+  .eyebrow {
+    font-size: 14px;
+  }
+
+  .section-heading p,
+  .courses-intro .section-heading p,
+  .benefits-section .section-heading p,
+  .testimonials-section .section-heading p,
+  .hero-description,
+  .bootcamp-copy p,
+  .benefit-item p,
+  .lms-copy > p,
+  .referral-copy > p,
+  .testimonial-card p,
+  .cta-inner p {
+    font-size: 18px;
+  }
+
+  .course-category {
+    font-size: 13px;
+  }
+
+  .course-card h3 {
+    font-size: 20px;
+  }
+
+  .course-card-meta {
+    font-size: 14px;
+  }
+
+  .course-price b {
+    font-size: 22px;
+  }
+
+  .course-price s {
+    font-size: 13px;
+  }
+
+  .bootcamp-event-details,
+  .lms-features li {
+    font-size: 15px;
+  }
+
+  .bootcamp-event h3 {
+    font-size: 22px;
+  }
+
+  .bootcamp-status {
+    font-size: 14px;
+  }
+
+  .benefit-item h3,
+  .testimonial-card h3 {
+    font-size: 17px;
+  }
+
+  .testimonial-attribution {
+    font-size: 15px;
+  }
+
+  .footer-link-col a,
+  .footer-contact-col a,
+  .footer-contact-col span {
+    font-size: 16px;
+  }
+
+  .footer-link-col h3,
+  .footer-contact-col h3,
+  .footer-app-col h3 {
+    font-size: 18px;
+  }
+
+  .footer-portal-button {
+    font-size: 15px;
+  }
+
+  .footer-bottom {
+    font-size: 14px;
+  }
+}
+
+.cta-icon .cta-rocket {
+  display: block;
+  width: 31px;
+  height: 31px;
+  stroke-width: 2.2;
+}
+
+@media (max-width: 700px) {
+  .bootcamp-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .bootcamp-art {
+    order: -1;
+    width: 100%;
+    min-height: 0;
+    height: clamp(175px, 55vw, 210px);
+    margin: 0;
+  }
+
+  .bootcamp-art img {
+    display: block;
+    height: 100%;
+    min-height: 0;
+    object-position: 58% center;
+  }
+
+  .bootcamp-copy {
+    order: 0;
+  }
+
+  .bootcamp-event {
+    order: 1;
+  }
+
+  .testimonial-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    overflow: visible;
+    scroll-snap-type: none;
+  }
+
+  .testimonial-card {
+    flex: none;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 900px) {
+  .main-nav a,
+  .login-link {
+    font-size: 14px;
+  }
+
+  .course-card h3 {
+    font-size: 16px;
+  }
+
+  .course-card-meta {
+    font-size: 12px;
+  }
+
+  .course-price b {
+    font-size: 17px;
+  }
+
+  .course-price s {
+    font-size: 12px;
+  }
+
+  .bootcamp-event-details,
+  .lms-features li {
+    font-size: 14px;
+  }
+
+  .benefit-item p {
+    font-size: 14px;
+  }
+
+  .testimonial-card p {
+    font-size: 14px;
+  }
+
+  .testimonial-attribution {
+    font-size: 13px;
+  }
+
+  .footer-link-col a,
+  .footer-contact-col a,
+  .footer-contact-col span {
+    font-size: 15px;
+  }
+
+  .footer-link-col h3,
+  .footer-contact-col h3,
+  .footer-app-col h3 {
+    font-size: 16px;
+  }
+
+  .footer-bottom {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 700px) {
+  .main-nav a {
+    font-size: 16px;
+  }
+
+  .hero-pill,
+  .eyebrow {
+    font-size: 13px;
+  }
+
+  .section-heading p,
+  .courses-intro .section-heading p,
+  .benefits-section .section-heading p,
+  .testimonials-section .section-heading p,
+  .bootcamp-copy p,
+  .referral-copy > p,
+  .cta-inner p {
+    font-size: 16px;
+  }
+
+  .course-category {
+    font-size: 13px;
+  }
+
+  .course-card-meta {
+    font-size: 14px;
+  }
+
+  .bootcamp-event-details,
+  .lms-features li {
+    font-size: 14px;
+  }
+
+  .benefit-item h3 {
+    font-size: 15px;
+  }
+
+  .benefit-item p,
+  .testimonial-card p {
+    font-size: 15px;
+  }
+
+  .testimonial-card h3 {
+    font-size: 14px;
+  }
+
+  .testimonial-attribution {
+    font-size: 14px;
+  }
+
+  .footer-link-col a,
+  .footer-contact-col a,
+  .footer-contact-col span {
+    font-size: 15px;
+  }
+
+  .footer-link-col h3,
+  .footer-contact-col h3,
+  .footer-app-col h3 {
+    font-size: 16px;
+  }
+
+  .footer-bottom {
+    font-size: 14px;
   }
 }

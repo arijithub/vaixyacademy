@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" fill="none">
+  <defs>
+    <linearGradient id="pack" x1="88" y1="102" x2="267" y2="311" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24436C"/>
+      <stop offset=".56" stop-color="#10294C"/>
+      <stop offset="1" stop-color="#081A35"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="319" y1="103" x2="383" y2="297" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3FAFF"/>
+      <stop offset=".5" stop-color="#A9C3D8"/>
+      <stop offset=".72" stop-color="#F8FCFF"/>
+      <stop offset="1" stop-color="#92ACC3"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="432" y1="107" x2="596" y2="301" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C4775"/>
+      <stop offset="1" stop-color="#102744"/>
+    </linearGradient>
+    <linearGradient id="ceramic" x1="638" y1="176" x2="758" y2="295" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C8D9E8"/>
+    </linearGradient>
+    <linearGradient id="canvas" x1="790" y1="140" x2="922" y2="302" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1DFBF"/>
+      <stop offset="1" stop-color="#B9966A"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="matrix(0 180 -420 0 499 181)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#248DFF" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#248DFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="46" y="46" width="880" height="300" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+      <feOffset dy="10"/>
+      <feColorMatrix values="0 0 0 0 0.01 0 0 0 0 0.05 0 0 0 0 0.12 0 0 0 .38 0"/>
+      <feBlend in2="SourceGraphic" result="shadow"/>
+      <feComposite in="SourceGraphic" in2="shadow" operator="over"/>
+    </filter>
+  </defs>
+  <ellipse cx="490" cy="183" rx="430" ry="163" fill="url(#halo)"/>
+  <path d="M52 300c181-49 302-62 444-35 141 27 255 31 410-12" stroke="#50D7F2" stroke-opacity=".24" stroke-width="2"/>
+  <path d="M80 90c122-59 256-51 353-14" stroke="#64CAFF" stroke-opacity=".2" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <path d="M116 119c0-25 20-45 45-45h48c25 0 45 20 45 45v25l17 21v123c0 25-20 45-45 45h-82c-25 0-45-20-45-45V165l17-21v-25Z" fill="url(#pack)" stroke="#6688AD" stroke-width="4"/>
+    <path d="M153 77c0-26 15-43 32-43s32 17 32 43" stroke="#6E8DAD" stroke-width="9"/>
+    <path d="M130 160c20 14 40 21 55 21 18 0 38-7 58-21v99c0 20-16 36-36 36h-41c-20 0-36-16-36-36v-99Z" fill="#17375F" stroke="#54769D" stroke-width="3"/>
+    <path d="m168 205 17 31 25-35" stroke="#75E6F3" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+    <text x="152" y="260" fill="#E9F6FF" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">VAIXY</text>
+    <path d="M318 101h69l-5 34 17 18v122c0 14-11 25-25 25h-43c-14 0-25-11-25-25V153l17-18-5-34Z" fill="url(#steel)" stroke="#E6F5FF" stroke-width="3"/>
+    <rect x="331" y="79" width="43" height="27" rx="8" fill="#A8C2D8" stroke="#E6F5FF" stroke-width="3"/>
+    <path d="M341 170v75" stroke="#FFFFFF" stroke-opacity=".7" stroke-linecap="round" stroke-width="6"/>
+    <path d="m344 192 10 18 14-21" stroke="#316795" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+    <text x="338" y="255" fill="#264D73" font-family="Arial, sans-serif" font-size="10" font-weight="700">VAIXY</text>
+    <path d="m473 92 43 19 24-11 26 11 42-19 43 36-26 36-18-11v154H473V153l-18 11-26-36 44-36Z" fill="url(#shirt)" stroke="#5C82A8" stroke-width="3"/>
+    <path d="m516 111 23 23 27-23" stroke="#92BAD8" stroke-width="3"/>
+    <circle cx="540" cy="179" r="27" fill="#14385E" stroke="#5F98C4" stroke-width="2"/>
+    <path d="m527 174 13 22 16-25" stroke="#67E2F0" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+    <text x="514" y="224" fill="#E7F5FF" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">VAIXY</text>
+    <path d="M671 185h60v94c0 18-14 32-32 32h-30c-18 0-32-14-32-32v-63c0-17 14-31 31-31h3Z" fill="url(#ceramic)" stroke="#E9F4FB" stroke-width="3"/>
+    <path d="M729 202h18c19 0 30 11 30 30v10c0 20-12 32-32 32h-8" stroke="#D4E4F1" stroke-width="13"/>
+    <path d="m687 220 10 19 14-21" stroke="#2F80BC" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+    <text x="682" y="262" fill="#315C82" font-family="Arial, sans-serif" font-size="9" font-weight="700">VAIXY</text>
+    <path d="M812 145h96v151c0 9-7 16-16 16h-64c-9 0-16-7-16-16V145Z" fill="url(#canvas)" stroke="#E9D3AE" stroke-width="3"/>
+    <path d="M831 151v-28c0-22 14-37 29-37s29 15 29 37v28" stroke="#BD9D71" stroke-width="8"/>
+    <path d="m846 201 13 23 17-27" stroke="#244A70" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+    <text x="835" y="250" fill="#213E5E" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">VAIXY</text>
+    <text x="830" y="266" fill="#4C6179" font-family="Arial, sans-serif" font-size="7" font-weight="700" letter-spacing="1">ACADEMY</text>
+  </g>
+  <g fill="#F6C55C">
+    <path d="m286 106 5 12 12 5-12 5-5 12-5-12-12-5 12-5 5-12Z"/>
+    <path d="m775 85 4 9 9 4-9 4-4 9-4-9-9-4 9-4 4-9Z"/>
+  </g>
+  <circle cx="300" cy="276" r="4" fill="#58DDEB"/><circle cx="781" cy="124" r="4" fill="#58DDEB"/>
+</svg>

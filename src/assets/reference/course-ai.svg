@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="48" y1="20" x2="656" y2="402" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07172E"/>
+      <stop offset=".54" stop-color="#123B72"/>
+      <stop offset="1" stop-color="#07172E"/>
+    </linearGradient>
+    <linearGradient id="brain" x1="230" y1="104" x2="456" y2="314" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#80F4F5"/>
+      <stop offset=".46" stop-color="#37B8FF"/>
+      <stop offset="1" stop-color="#776BFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 212 -272 0 362 208)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1CB7FF" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#1CB7FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h720v420H0z"/>
+  <path fill="url(#glow)" d="M0 0h720v420H0z"/>
+  <circle cx="358" cy="207" r="155" stroke="#65DFFF" stroke-opacity=".24"/>
+  <circle cx="358" cy="207" r="126" stroke="#65DFFF" stroke-opacity=".18"/>
+  <path d="M138 296c94-83 119-167 220-175 89-7 139 69 222 13" stroke="#52CBFF" stroke-opacity=".38" stroke-width="2"/>
+  <path d="M115 158c91 30 133 120 222 139 88 18 153-41 268-22" stroke="#69F0E0" stroke-opacity=".25" stroke-width="2"/>
+  <g fill="#81F4F5">
+    <circle cx="138" cy="296" r="5"/><circle cx="215" cy="232" r="4"/><circle cx="287" cy="166" r="5"/>
+    <circle cx="358" cy="121" r="4"/><circle cx="472" cy="141" r="5"/><circle cx="580" cy="134" r="4"/>
+    <circle cx="115" cy="158" r="4"/><circle cx="238" cy="229" r="5"/><circle cx="337" cy="292" r="4"/>
+    <circle cx="469" cy="288" r="5"/><circle cx="605" cy="275" r="4"/>
+  </g>
+  <path d="M405 111c-20-17-52-12-65 10-25-5-49 13-49 39-24 14-29 45-10 65-8 25 6 52 31 59 10 25 39 35 63 21 25 14 56 5 66-22 24-8 37-35 27-59 18-21 12-52-12-65 1-26-22-47-51-48Z" fill="#102B57" stroke="url(#brain)" stroke-width="5"/>
+  <path d="M360 121v180m-1-145-46-26m47 45 49-28m-50 52-63-3m64 27 59-7m-59 27-43 29m44-31 46 37m-46-120 1 94" stroke="url(#brain)" stroke-linecap="round" stroke-width="4"/>
+  <g fill="#D7FFFF">
+    <circle cx="360" cy="121" r="6"/><circle cx="313" cy="130" r="6"/><circle cx="409" cy="129" r="6"/>
+    <circle cx="297" cy="183" r="6"/><circle cx="423" cy="176" r="6"/><circle cx="317" cy="239" r="6"/>
+    <circle cx="420" cy="234" r="6"/><circle cx="360" cy="301" r="6"/>
+  </g>
+  <path d="M66 359h588" stroke="#C8E8FF" stroke-opacity=".16"/>
+  <path d="M66 359h150" stroke="#51DDEB" stroke-width="3"/>
+</svg>

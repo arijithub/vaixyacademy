@@ -8233,3 +8233,115 @@ body {
     font-size: 14px;
   }
 }
+
+.courses-section,
+.benefits-section,
+.lms-section,
+.testimonials-section {
+  padding-block: 68px;
+}
+
+.course-card {
+  border-color: rgba(203, 213, 225, 0.72);
+  box-shadow: none;
+}
+
+.course-card:hover {
+  border-color: #cbdced;
+  box-shadow: 0 10px 26px rgba(14, 43, 82, 0.07);
+}
+
+.course-card-bottom {
+  align-items: center;
+}
+
+.course-price {
+  align-items: baseline;
+}
+
+.course-price b,
+.course-price s {
+  line-height: 1;
+}
+
+.benefit-grid {
+  gap: clamp(18px, 3vw, 38px);
+}
+
+.benefit-item {
+  min-height: 0;
+  padding: 12px 8px;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.benefit-icon {
+  width: 46px;
+  height: 46px;
+  margin-bottom: 13px;
+  background: transparent;
+  border: 0;
+  border-radius: 50%;
+}
+
+.testimonial-card {
+  min-height: 178px;
+  padding: 21px;
+}
+
+.testimonial-card p {
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.referral-products-image {
+  mix-blend-mode: normal;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 7%, #000 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 7%, #000 100%);
+}
+
+.cta-inner {
+  background:
+    radial-gradient(ellipse at 80% 10%, rgba(81, 147, 245, 0.25), transparent 36%),
+    linear-gradient(108deg, #071733 0%, #10336c 60%, #1766bd 100%);
+}
+
+@media (max-width: 900px) {
+  .courses-section,
+  .benefits-section,
+  .lms-section,
+  .testimonials-section {
+    padding-block: 54px;
+  }
+
+}
+
+@media (max-width: 700px) {
+  .courses-section,
+  .benefits-section,
+  .lms-section,
+  .testimonials-section {
+    padding-block: 40px;
+  }
+
+  .benefit-item {
+    padding: 10px 5px;
+  }
+
+  .testimonial-card {
+    min-height: 0;
+    padding: 18px;
+  }
+
+  .testimonial-card p {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .referral-products-image {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 4%, #000 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 4%, #000 100%);
+  }
+}
